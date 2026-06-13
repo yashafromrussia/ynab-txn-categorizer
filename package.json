@@ -14,9 +14,9 @@
   "devDependencies": {
     "@types/fast-levenshtein": "0.0.4",
     "@types/node": "^20.0.0",
-    "tsx": "^4.0.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.0.0",
-    "vitest": "^1.0.0"
+    "vitest": "^4.1.8"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "3.0.71",
